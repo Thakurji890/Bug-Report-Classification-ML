@@ -1,0 +1,4 @@
+Source,Projects,Total_Records,Bug_Count,Non_Bug_Count,Percentage
+bugzilla,5,201460,157704,43756,31.73
+github,32,316636,216108,100528,49.87
+jira,15,116827,71314,45513,18.4
