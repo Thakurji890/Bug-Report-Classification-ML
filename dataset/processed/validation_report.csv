@@ -1,0 +1,10 @@
+Validation Check,Passed
+No missing text,True
+No empty text,True
+No duplicate text,True
+No missing targets,True
+Valid binary labels,True
+Correct label encoding,True
+No missing projects,True
+No missing sources,True
+All 52 projects retained,True
