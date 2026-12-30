@@ -16,6 +16,7 @@ venv/
 # Large datasets
 dataset/raw/
 dataset/processed/processed_bug_reports.csv
+dataset/features/
 
 # Environment variables
 .env
