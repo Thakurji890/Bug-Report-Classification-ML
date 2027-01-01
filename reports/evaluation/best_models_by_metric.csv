@@ -1,0 +1,8 @@
+,Best_Model,Score (%)
+Accuracy,Logistic Regression,84.83
+Precision,Linear SVM,87.16
+Recall,Random Forest,98.46
+F1_Score,Logistic Regression,89.53
+Balanced_Accuracy,Linear SVM,79.89
+Macro_F1,Linear SVM,80.99
+ROC_AUC,Logistic Regression,90.53

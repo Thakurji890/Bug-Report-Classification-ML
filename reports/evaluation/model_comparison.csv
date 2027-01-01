@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,Balanced_Accuracy,Macro_F1,ROC_AUC
+Logistic Regression,84.83,86.95,92.28,89.53,79.72,80.98,90.53
+Linear SVM,84.75,87.16,91.83,89.44,79.89,80.99,90.31
+Random Forest,78.31,77.06,98.46,86.46,64.5,65.99,87.81
